@@ -1,114 +1,75 @@
+![Corrida Ansiosa 2D](img/banner.png)
+
 # 🏎️ Corrida Ansiosa 2D
 
-<p align="center">
-  <img src="img/banner.png" alt="Corrida Ansiosa 2D - Banner oficial" width="100%">
-</p>
+**Um jogo de corrida 2D desenvolvido em Java.**
 
-<p align="center">
-  <strong>Velocidade, reflexos e adrenalina em uma corrida arcade 2D!</strong>
-</p>
+Um projeto acadêmico inspirado em jogos clássicos de corrida arcade, com foco em diversão, reflexos e desvio de obstáculos.
 
-<p align="center">
-  <a href="#português">🇧🇷 Português</a> •
-  <a href="#english">🇺🇸 English</a>
-</p>
+🇧🇷 [Português](#-português) | 🇺🇸 [English](#-english)
 
 ---
 
-## 🇧🇷 Português
+# 🇧🇷 Português
 
-### 🎮 Sobre o projeto
+## 📖 Sobre o projeto
 
-**Corrida Ansiosa 2D** é um jogo de corrida arcade desenvolvido em Java, com uma perspectiva 2D e foco em reflexos, velocidade e diversão.
+O **Corrida Ansiosa 2D** é um jogo de corrida desenvolvido em Java, utilizando Swing e AWT para sua interface gráfica.
 
-O jogador precisa desviar dos obstáculos, coletar moedas e utilizar recursos especiais para continuar na pista e alcançar os melhores resultados.
+O objetivo é dirigir, desviar do trânsito, coletar moedas e utilizar recursos disponíveis durante a partida para alcançar a maior pontuação possível.
 
-O projeto foi desenvolvido como uma atividade acadêmica, utilizando Java e a biblioteca Swing/AWT.
+## 🎮 Funcionalidades
 
-### ✨ Funcionalidades
-
-- 🏎️ Movimentação do veículo.
-- 🚧 Obstáculos e tráfego na pista.
-- 🪙 Sistema de coleta de moedas.
+- 🚗 Movimentação do veículo.
+- 🚧 Obstáculos e trânsito.
+- 🪙 Coleta de moedas.
 - ⚡ Sistema de nitro.
 - ❤️ Sistema de vidas.
-- 🎵 Efeitos sonoros e trilha sonora.
+- 🔊 Efeitos sonoros e música.
+- 🏁 Sistema de pontuação e recorde.
 
-### 🛠️ Tecnologias utilizadas
+## 🌎 Versões disponíveis
 
-| Tecnologia | Utilização |
+O projeto está organizado em duas versões, permitindo que jogadores escolham seu idioma preferido.
+
+| Idioma | Pasta |
 |---|---|
-| Java | Linguagem de programação |
-| Java Swing | Interface gráfica |
-| Java AWT | Elementos gráficos e eventos |
-| Apache NetBeans | Ambiente de desenvolvimento |
+| 🇧🇷 Português | `games/jogo-em-portugues` |
+| 🇺🇸 English | `games/game-in-english` |
 
-### ▶️ Como executar
+## 🛠️ Tecnologias utilizadas
 
-1. Instale o Java JDK.
-2. Abra o Apache NetBeans.
-3. Selecione **File → Open Project**.
-4. Localize a pasta do projeto.
-5. Aguarde o carregamento.
-6. Execute o projeto.
+- Java
+- Java Swing
+- Java AWT
+- Apache NetBeans
 
-### 📸 Galeria
+## ▶️ Como executar
 
-*Capturas de tela do jogo serão adicionadas aqui.*
-
-### 👨‍💻 Desenvolvimento
-
-Projeto desenvolvido com auxílio de ferramentas de inteligência artificial, como parte de uma atividade acadêmica.
+1. Baixe a versão desejada na pasta correspondente ao idioma.
+2. Extraia os arquivos do projeto.
+3. Abra o projeto no Apache NetBeans.
+4. Execute a classe principal.
 
 ---
 
-## 🇺🇸 English
+# 🇺🇸 English
 
-### 🎮 About the project
+## 📖 About the project
 
-**Corrida Ansiosa 2D** is an arcade racing game developed in Java, featuring a 2D perspective and focusing on reflexes, speed and fun.
+**Corrida Ansiosa 2D** is a 2D racing game developed in Java, using Swing and AWT for its graphical interface.
 
-Players must avoid obstacles, collect coins and use special abilities to stay on the road and achieve the best results.
+The goal is to drive, dodge traffic, collect coins, and use available resources during the race to achieve the highest score possible.
 
-The project was developed as an academic assignment using Java and the Swing/AWT libraries.
+## 🎮 Features
 
-### ✨ Features
-
-- 🏎️ Vehicle movement.
-- 🚧 Road obstacles and traffic.
-- 🪙 Coin collection system.
+- 🚗 Vehicle movement.
+- 🚧 Obstacles and traffic.
+- 🪙 Coin collection.
 - ⚡ Nitro system.
-- ❤️ Life system.
-- 🎵 Sound effects and soundtrack.
+- ❤️ Lives system.
+- 🔊 Sound effects and music.
+- 🏁 Score and high-score system.
 
-### 🛠️ Technologies
+## 🌎 Available versions
 
-| Technology | Purpose |
-|---|---|
-| Java | Programming language |
-| Java Swing | Graphical interface |
-| Java AWT | Graphics and events |
-| Apache NetBeans | Development environment |
-
-### ▶️ How to run
-
-1. Install the Java JDK.
-2. Open Apache NetBeans.
-3. Select **File → Open Project**.
-4. Locate the project folder.
-5. Wait for the project to load.
-6. Run the project.
-
-### 📸 Screenshots
-
-*Game screenshots will be added here.*
-
-### 👨‍💻 Development
-
-This project was developed with the assistance of artificial intelligence tools as part of an academic assignment.
-
----
-
-<p align="center">
-  🏁 <strong>Corrida Ansiosa 2D — Race Beyond Your Limits!</strong>
-</p>
