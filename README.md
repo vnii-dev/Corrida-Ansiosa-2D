@@ -1,7 +1,7 @@
 # 🏎️ Corrida Ansiosa 2D
 
 <p align="center">
-  <img src="imagens/banner.png" alt="Corrida Ansiosa 2D - Banner oficial" width="100%">
+  <img src="img/banner.png" alt="Corrida Ansiosa 2D - Banner oficial" width="100%">
 </p>
 
 <p align="center">
