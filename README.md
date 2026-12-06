@@ -75,4 +75,33 @@ The goal is to drive, dodge traffic, collect coins, and use special abilities to
 
 - 🚗 Vehicle movement.
 - 🚧 Obstacles and traffic.
-- 🪙
+- 🪙 Coin collection.
+- ⚡ Nitro system.
+- ❤️ Life system.
+- 🔊 Sound effects and music.
+- 🏁 Score and high score system.
+
+🌎 Available versions
+
+Language| Folder
+🇧🇷 Portuguese| "games/jogo-em-portugues"
+🇺🇸 English| "games/game-in-english"
+
+🖼️ Screenshots
+
+Game screenshots will be added here after the visual update is completed.
+
+🛠️ Technologies used
+
+- Java
+- Java Swing
+- Java AWT
+- Apache NetBeans
+
+▶️ How to run
+
+1. Open the folder for your preferred language.
+2. Download the corresponding ZIP file.
+3. Extract the files.
+4. Open the project in Apache NetBeans.
+5. Run the main class.
