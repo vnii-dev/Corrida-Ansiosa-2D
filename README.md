@@ -7,9 +7,9 @@
   <img src="https://img.shields.io/badge/Java_Swing-2D6DB5?style=for-the-badge" alt="Java Swing">
   <img src="https://img.shields.io/badge/2D_Game-Arcade-blue?style=for-the-badge" alt="2D Game">
   <img src="https://img.shields.io/badge/Language-PT--BR%20%7C%20EN--US-purple?style=for-the-badge" alt="Languages">
-</p>A 2D arcade racing game developed in Java.
+</p>Um jogo arcade de corrida 2D desenvolvido em Java.
 
-Dodge obstacles, collect coins, and use special abilities to achieve the highest score possible!
+Desvie de obstáculos, colete moedas e utilize habilidades especiais para alcançar a maior pontuação possível!
 
 🇧🇷 "Português" (#-português) | 🇺🇸 "English" (#-english)
 
